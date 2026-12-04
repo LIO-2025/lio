@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>✈️ 2027년 튀르키예 여행 수첩</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="2027-02-13(토) ~ 02-22(월) · 8박 10일 · 일정·숙소·항공·예산 실시간 안내">
+<meta property="og:type" content="website">
+<meta property="og:title" content="✈️ 2027년 튀르키예 여행 수첩">
+<meta property="og:description" content="2027.02.13(토) ~ 02.22(월) · 8박 10일 · 이스탄불·카파도키아·안탈리아 일정 및 정산">
+<meta property="og:image" content="https://lio-2025.github.io/lio/turkiye-2027/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://lio-2025.github.io/lio/turkiye-2027/">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #181b20;
+    --muted: #646b78;
+    --border: #e4e7ed;
+    --accent: #0284c7;
+    --accent-soft: #e0f2fe;
+    --green: #16a34a;
+    --green-soft: #f0fdf4;
+    --amber: #d97706;
+    --amber-soft: #fffbeb;
+    --red: #dc2626;
+    --red-soft: #fef2f2;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1217;
+      --card: #181c24;
+      --text: #f1f3f7;
+      --muted: #9aa2b1;
+      --border: #272d38;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #4ade80;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #f87171;
+      --red-soft: rgba(239, 68, 68, 0.14);
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 16px 16px calc(28px + env(safe-area-inset-bottom));
+  }
+  .wrap { max-width: 1020px; margin: 0 auto; }
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero h1 { font-size: 20px; font-weight: 800; }
+  .hero-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .dday {
+    font-size: 16px;
+    font-weight: 800;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 760px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .card.hidden { display: none; }
+  .card-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+  .b-blue { background: var(--accent-soft); color: var(--accent); }
+  .b-green { background: var(--green-soft); color: var(--green); }
+  .b-amber { background: var(--amber-soft); color: var(--amber); }
+  .b-red { background: var(--red-soft); color: var(--red); }
+
+  .row {
+    padding: 9px 0;
+    border-bottom: 1px dashed var(--border);
+  }
+  .row:last-child { border-bottom: none; padding-bottom: 0; }
+  .row-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 700; font-size: 14px; }
+  .row-sub { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+  .sum-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .sum-cell {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 10px;
+  }
+  .sum-label { font-size: 11.5px; color: var(--muted); }
+  .sum-val { font-size: 15px; font-weight: 800; margin-top: 2px; }
+  .full-span { grid-column: 1 / -1; }
+  .member-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  @media (min-width: 520px) {
+    .member-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  .member-chip {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .member-chip input { width: 16px; height: 16px; accent-color: var(--accent); }
+  .member-chip.done { background: var(--green-soft); border-color: var(--green); }
+  .exp-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .exp-form input, .exp-form select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    font-family: inherit;
+  }
+  .exp-add {
+    grid-column: 1 / -1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .exp-list { list-style: none; margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .exp-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+  }
+  .exp-del {
+    border: none;
+    background: var(--red-soft);
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .settle-summary {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+  }
+
+  .chk-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .chk-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  .chk-item.done { opacity: 0.55; }
+  .chk-item.done .chk-title { text-decoration: line-through; }
+  .chk-item input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent); flex-shrink: 0; }
+  .chk-title { font-size: 14px; font-weight: 600; }
+  .chk-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  .actions {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 16px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--accent);
+    color: #fff;
+    flex: 1 1 200px;
+  }
+  .btn.sec {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .notice-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .notice-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .notice-form select, .notice-form textarea {
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13.5px;
+    font-family: inherit;
+  }
+  .notice-form textarea {
+    width: 100%;
+    min-height: 68px;
+    resize: vertical;
+    line-height: 1.45;
+  }
+  .notice-pin-chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: var(--muted);
+    cursor: pointer;
+    user-select: none;
+  }
+  .notice-pin-chk input { width: 16px; height: 16px; accent-color: var(--accent); }
+  .notice-submit {
+    margin-left: auto;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .notice-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .notice-item {
+    padding: 11px 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg);
+  }
+  .notice-item.pinned {
+    background: var(--amber-soft);
+    border-color: var(--amber);
+  }
+  .notice-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .notice-author { font-weight: 700; color: var(--text); }
+  .notice-body {
+    font-size: 13.5px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .notice-btns { display: flex; gap: 6px; }
+  .notice-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 7px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .notice-btn.del {
+    border-color: transparent;
+    background: var(--red-soft);
+    color: var(--red);
+  }
+  .day-block {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 13px;
+    margin-bottom: 10px;
+    background: var(--bg);
+  }
+  .day-block:last-child { margin-bottom: 0; }
+  .day-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .day-loc { font-size: 11px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .time-list { display: flex; flex-direction: column; gap: 5px; }
+  .time-row { display: grid; grid-template-columns: 76px 1fr; gap: 8px; font-size: 12.5px; line-height: 1.45; }
+  .time-t { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 700; color: var(--muted); white-space: nowrap; padding-top: 1px; }
+  .time-d { color: var(--text); }
+  .time-d b { font-weight: 700; }
+  .time-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1>✈️ 2027년 튀르키예 여행 수첩</h1>
+      <div class="hero-sub">2027-02-13(토) ~ 02-22(월) · 8박 10일 · 7명 4실 · 안탈리아 2안</div>
+    </div>
+    <div class="dday" id="dday">D-?</div>
+  </section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-sec="all">전체</button>
+    <button class="tab" data-sec="notice">📢 공지방</button>
+    <button class="tab" data-sec="plan">🗓️ 일정표</button>
+    <button class="tab" data-sec="settle">🧾 정산서</button>
+    <button class="tab" data-sec="flight">🛫 항공·동선</button>
+    <button class="tab" data-sec="stay">🏨 숙소·픽업</button>
+    <button class="tab" data-sec="cash">💶 현금·팁</button>
+  </nav>
+
+  <main class="grid">
+    <section class="card full-span" data-sec="notice">
+      <div class="card-title">📢 여행 공지방<span class="badge b-amber" id="noticeCount">공지 0건</span></div>
+      <ul class="notice-list" id="noticeList"></ul>
+    </section>
+
+    <section class="card full-span" data-sec="settle">
+      <div class="card-title">🧾 공동경비 정산서 (1€ ≈ 1,500원 기준)<span class="badge b-green">예약 확정 · 잔금 포함</span></div>
+      <div class="sum-box">
+        <div class="sum-cell">
+          <div class="sum-label">기결제 완료 (항공·숙소·계약금)</div>
+          <div class="sum-val">약 1,371만 원</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">예약 확정 · 현지 현찰 잔금</div>
+          <div class="sum-val">€1,060 (약 159만)</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">사전결제 예정 (1/25 디너크루즈)</div>
+          <div class="sum-val">€346.5 (약 52만)</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">확정 총 경비 (팁·입장료 별도)</div>
+          <div class="sum-val">약 1,582만 (인당 226만)</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>✅ ① 국제선 왕복 (OZ551 · KE956, 롯데카드)</span><span>6,819,400원 (결제완료)</span></div>
+        <div class="row-sub">항공료 6,749,400원 + 발권수수료 70,000원 (1인 약 974,200원)</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>✅ ② 국내선 3구간 (TK2006·PC3505·TK2419, 아멕스)</span><span>1,857,653원 (결제완료)</span></div>
+        <div class="row-sub">651,132 + 536,593 + 669,928원 (1인 약 265,379원)</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>✅ ③ 숙소 3곳 (4실 8박 · 조식/올인클루시브)</span><span>2,620,836원 + €1,047.9 (결제완료)</span></div>
+        <div class="row-sub">에르보이 €1,047.90(약 157.2만) + 스톤하우스 1,561,788원 + 씨라이프 1,059,048원</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>✅ ④ 릴라이언스 투어·열기구 (총 €1,360 예약확정)</span><span>계약금 €560 결제완료 · 잔금 €800 현금</span></div>
+        <div class="row-sub">확정서 수령 완료 · 현장 현금 잔금 €800(약 120만 원)은 이미 확보된 공통비에서 현찰 지불</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>💵 ⑤ 공항 픽업 2건 (예약확정 · 현장 현찰 잔금)</span><span>€260 (약 39만 원)</span></div>
+        <div class="row-sub">에르보이 왕복 €180(체크인 현금) + 씨라이프 왕복 €80(도착일 현금) — 모두 예약 확정, 공통비 내 충당</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>🚢 ⑥ 보스포러스 디너크루즈 (1/25 온라인 결제 예정)</span><span>€346.50 (약 52만 원)</span></div>
+        <div class="row-sub">공용 테이블+왕복 픽업+주류 2잔 · 남은 공통비 290만 원 안에서 현찰 잔금(€1,060)+크루즈(€346.5) 모두 충당 가능</div>
+      </div>
+      <div class="row" style="margin-top:10px;">
+        <div class="row-top"><span>💸 현지 추가 지출 · 1/N 정산 내역</span></div>
+        <div class="row-sub">현지에서 쓴 추가 지출이 생기면 방장이 여기에 반영해 드려요 (1€=1,500원 · 1₺=42원 환산)</div>
+        <ul class="exp-list" id="expList"></ul>
+        <div class="settle-summary" id="settleSummary">아직 추가된 현지 지출이 없어요.</div>
+      </div>
+    </section>
+    <section class="card" data-sec="flight">
+      <div class="card-title">🛫 항공권 (전원 발권 완료)<span class="badge b-green">완납</span></div>
+      <div class="row">
+        <div class="row-top"><span>2/13(토) OZ551 인천 → 이스탄불(IST)</span><span>13:55 ~ 20:05</span></div>
+        <div class="row-sub">모바일 체크인 2/11 13:55 자동 선점 예약</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>2/16(화) TK2006 IST → 네브셰히르(NAV)</span><span>14:30 ~ 15:50</span></div>
+        <div class="row-sub">터키항공 직항 · PNR 발권완료 · 카파도키아 이동</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>2/19(금) PC3505 카이세리(ASR) → 안탈리아(AYT)</span><span>09:50 ~ 11:05</span></div>
+        <div class="row-sub">페가수스 직항 · PNR 발권완료 · 릴라이언스 조기 샌딩 · 씨라이프 픽업 연결</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>2/21(일) TK2419 AYT → IST · KE956 귀국</span><span>17:30 도착 / 21:55 출발</span></div>
+        <div class="row-sub">IST 환승 여유 4시간 25분 · 2/22 13:55 인천 도착</div>
+      </div>
+    </section>
+
+    <section class="card" data-sec="stay">
+      <div class="card-title">🏨 숙소 · 픽업 · 투어<span class="badge b-blue">4실 완납</span></div>
+      <div class="row">
+        <div class="row-top"><span>이스탄불 · Erboy Hotel (2/13~16, 3박)</span><span>왕복 €180</span></div>
+        <div class="row-sub">도착 13번 출구 밖 노란 N28 표지판 · 왓츠앱 총무 별도 안내<br>리턴 2/16 11:00 · 체크인 시 현금 지불</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>괴레메 · Stone House Cave (2/16~19, 3박)</span><span>릴라이언스 투어</span></div>
+        <div class="row-sub">16인승 스프린터 + 열기구(7인) · 계약금 €560 완납 · 잔금 €800 현금<br>왓츠앱 총무 별도 안내 (기상 취소 시 2/18 재예약/환불)</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>안탈리아 · Sealife Family Resort (2/19~21, 2박)</span><span>왕복 €80</span></div>
+        <div class="row-sub">올인클루시브 · 2/19 11:05 터미널 밖 대표 투숙객 이름표<br>비상 왓츠앱 총무 별도 안내 · 리턴 2/21 체크인 시 재확인</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>2/15(월) 보스포러스 디너크루즈</span><span>€346.50</span></div>
+        <div class="row-sub">20:45 카바타슈 출발 · 공용 테이블 + 호텔 무료 픽업 · 1/25 결제</div>
+      </div>
+    </section>
+
+    <section class="card" data-sec="cash">
+      <div class="card-title">💶 현지 현금 · 예산 (공통비 290만 원)<span class="badge b-amber">현금 챙기기</span></div>
+      <div class="row">
+        <div class="row-top"><span>릴라이언스 투어 잔금</span><span>€800 (현장 현금)</span></div>
+        <div class="row-sub">열기구 7인 €700 포함 · 도착 시 지불</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>에르보이 공항 왕복 픽업</span><span>€180 (체크인 현금)</span></div>
+        <div class="row-sub">7인 왕복 (카드는 €198)</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>씨라이프 공항 왕복 픽업</span><span>€80 (체크인 현금)</span></div>
+        <div class="row-sub">1~7인 단독 차량</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span>카파도키아 팁 · 입장료 · 개인 경비</span><span>유로/리라</span></div>
+        <div class="row-sub">가이드 €20~30/일 · 기사 €10~15/일(팀) · 입장지 1인 €30~32<br>추가 공금 1인 55만 원(총 280만 원 · 현지 식비/입장료/팁 포함, 남으면 1/N 환불) · 개인 트래블월렛 20만 원(총 300만 원 딱 맞춤) · 트램 컨택리스(65TL)</div>
+      </div>
+    </section>
+
+    <section class="card" data-sec="plan">
+      <div class="card-title">🗓️ 8박 10일 일자별 디테일 일정<span class="badge b-blue">완전판</span></div>
+
+      <div class="day-block">
+        <div class="day-head"><span>1일차 · 2/13(토) 인천 → 이스탄불</span><span class="day-loc">Erboy Hotel</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">13:55</span><span class="time-d"><b>인천공항 T2 출발</b> (아시아나 OZ551 직항)<div class="time-sub">예약 발권완료 · 출발 3시간 전(10:55) 수속 권장 · 공항 유로 1,000€ + 리라 10~20만 원 환전</div></span></div>
+          <div class="time-row"><span class="time-t">20:05</span><span class="time-d"><b>이스탄불 신공항(IST) 도착</b> · 입국심사 및 수하물 수취<div class="time-sub">도착 후 공항 와이파이 연결 → 에르보이 픽업 왓츠앱(총무 별도 안내) 연락</div></span></div>
+          <div class="time-row"><span class="time-t">21:30~</span><span class="time-d"><b>에르보이 전용 밴 미팅</b> (13번 출구 밖 노란 N 28 표지판)<div class="time-sub">Exit No. 13 밖 대기 · 7인+짐7개 전용 밴 (왕복 €180, 체크인 시 현금 결제)</div></span></div>
+          <div class="time-row"><span class="time-t">22:45</span><span class="time-d"><b>Erboy Hotel 체크인</b> (4실 3박 · 22:00~23:00 야간 체크인 승인)<div class="time-sub">Booking.com 예약확정(번호 비공개) (PIN 비공개) · 주소: Ebusuut Cad. No:18 Eminonu · 대표자 대표 투숙객</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>2일차 · 2/14(일) 이스탄불 구시가지 도보</span><span class="day-loc">이스탄불</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">08:00</span><span class="time-d"><b>호텔 뷔페 조식</b> 후 도보 출발<div class="time-sub">에르보이 조식 포함 · 시르케지에서 술탄아흐메트 광장까지 도보 약 12분</div></span></div>
+          <div class="time-row"><span class="time-t">09:45</span><span class="time-d"><b>아야소피아 외관 &amp; 블루모스크 관람</b> (도보)<div class="time-sub">블루모스크 무료 입장 · 여성 스카프/긴 치마·긴 바지 등 단정한 복장 필수</div></span></div>
+          <div class="time-row"><span class="time-t">11:00</span><span class="time-d"><b>구시가지 먹거리·간식 탐방</b> (도보 여유롭게)<div class="time-sub">거리 간식(시미트·군밤·옥수수) 소량 나눠 먹기<br>💡 <b>[관광 2안]</b> 지하궁전 (1인 1,950TL 유료 · 수면 기둥 사진 명소)</div></span></div>
+          <div class="time-row"><span class="time-t">12:30</span><span class="time-d"><b>점심 · 타리히 술탄아흐메트 쾨프테시</b> (도보 · 광장 인근)<div class="time-sub">100년 전통 떡갈비 · 주소: Alemdar, Divan Yolu Cd. No:12</div></span></div>
+          <div class="time-row"><span class="time-t">14:00</span><span class="time-d"><b>아라스타 바자르 &amp; 돌길 골목 · 디저트</b> (도보)<div class="time-sub">골목 산책 후 바클라바 또는 쿠나페와 차이(홍차) 타임</div></span></div>
+          <div class="time-row"><span class="time-t">16:00</span><span class="time-d"><b>[사진명소 1] 세븐힐스 루프톱</b> (도보 5분)<div class="time-sub">아야소피아·블루모스크 양쪽 전망 음료 타임 (강풍·우천 시 실내 좌석)</div></span></div>
+          <div class="time-row"><span class="time-t">18:45</span><span class="time-d"><b>구시가지 석식 후 에르보이 호텔 복귀</b> (도보)<div class="time-sub">기본: 구시가지 터키 가정식·해산물<br>💡 <b>[맛집 2안·한식]</b> 고려정(Korecan Restaurant) · 술탄아흐메트 (김치찌개·불고기 · +90 539 703 33 33)</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>3일차 · 2/15(월) 구시가지 · 디너크루즈</span><span class="day-loc">이스탄불</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">08:00</span><span class="time-d"><b>호텔 조식</b></span></div>
+          <div class="time-row"><span class="time-t">09:30</span><span class="time-d"><b>쉴레이마니예 모스크 언덕</b> (도보)<div class="time-sub">시르케지에서 언덕 오르막 도보 이동 · 이스탄불 시내 파노라마 조망</div></span></div>
+          <div class="time-row"><span class="time-t">11:00</span><span class="time-d"><b>이집션 바자르 (스파이스 바자르)</b> (도보 7분)<div class="time-sub">향신료·치즈·로쿰·터키 커피 구경 및 소량 쇼핑</div></span></div>
+          <div class="time-row"><span class="time-t">12:30</span><span class="time-d"><b>점심 · 카라쾨이 로칸타스</b> (T1 트램 2분)<div class="time-sub">에미뇌뉘 → 카라쾨이 T1 탑승 (컨택리스 해외결제 카드 65TL 직결제) · 터키 정통 백반</div></span></div>
+          <div class="time-row"><span class="time-t">14:00</span><span class="time-d"><b>[사진명소 2] 갈라타 타워 골목 &amp; 갈라타 다리</b> (도보 15~20분)<div class="time-sub">타워 주변 돌길 골목 스냅 · 갈라타 다리 낚시꾼 풍경</div></span></div>
+          <div class="time-row"><span class="time-t">16:15</span><span class="time-d"><b>에르보이 호텔 복귀 · 크루즈 준비</b> (도보/트램)<div class="time-sub">자투리 시간 그랜드 바자르 구경 가능 · 17시경 가벼운 간식 후 18:45 로비 집결</div></span></div>
+          <div class="time-row"><span class="time-t">19:00</span><span class="time-d"><b>크루즈 무료 셔틀 픽업 대기</b> (호텔 로비)<div class="time-sub">19:15경부터 순차 픽업 → 카바타슈(Kabataş) 부두 이동</div></span></div>
+          <div class="time-row"><span class="time-t">20:30~</span><span class="time-d"><b>G Bosphorus 디너크루즈</b> (20:45 출항 ~ 자정 귀항)<div class="time-sub">공용 테이블+왕복 픽업+주류 2잔 €346.50 (1/25 사전결제 예정) · 복귀 후 00:30 전후 취침</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>4일차 · 2/16(화) 이스탄불 → 카파도키아</span><span class="day-loc">Stone House</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">08:30</span><span class="time-d"><b>호텔 조식 및 체크아웃</b> · 짐 정리 후 로비 집결</span></div>
+          <div class="time-row"><span class="time-t">11:00</span><span class="time-d"><b>에르보이 → IST 공항 리턴 픽업</b> (왕복 €180에 포함)</span></div>
+          <div class="time-row"><span class="time-t">14:30</span><span class="time-d"><b>IST 출발 → 15:50 네브셰히르(NAV) 도착</b> (터키항공 TK 2006)<div class="time-sub">아고다 예약확정 · PNR 발권완료 · 위탁 15kg + 휴대 8kg</div></span></div>
+          <div class="time-row"><span class="time-t">16:00~</span><span class="time-d"><b>릴라이언스 공항 픽업 → 괴레메 이동</b><div class="time-sub">출구 대표 투숙객 이름표 기사 미팅 · 비상 왓츠앱 총무 별도 안내</div></span></div>
+          <div class="time-row"><span class="time-t">17:30</span><span class="time-d"><b>Stone House Cave Hotel 체크인</b> (디럭스 4실 3박)<div class="time-sub">아고다 예약확정 · 주소: İsali Mah. İçeridere Cad. No:22 · 내일 새벽 열기구 픽업 시각 확인</div></span></div>
+          <div class="time-row"><span class="time-t">18:30</span><span class="time-d"><b>저녁 · 괴레메 중심가 세데프(Sedef)</b> (도보 2~3분) · 조기 취침</span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>5일차 · 2/17(수) 열기구 · 레드투어</span><span class="day-loc">카파도키아</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">새벽</span><span class="time-d"><b>열기구 일출 비행</b> (전날 저녁 확정 시각 픽업 · 왕복 셔틀)<div class="time-sub">영하권 날씨 경량패딩·장갑·모자 필수 · 기상 결항 시 2/18 재시도 또는 전액 환불</div></span></div>
+          <div class="time-row"><span class="time-t">08:30</span><span class="time-d"><b>호텔 복귀 뷔페 조식</b> (08:00~10:00 운영) 및 휴식</span></div>
+          <div class="time-row"><span class="time-t">10:30~</span><span class="time-d"><b>릴라이언스 프라이빗 레드투어 전일</b> (16인승 전용 밴 · 6~8시간)<div class="time-sub">기사+영어 가이드 · 잔금 €800 현장 현금 · 유료 입장지 1인 €30~32 · 팁(가이드 €20~30/기사 €10~15, 팀 전체)</div></span></div>
+          <div class="time-row"><span class="time-t">19:00</span><span class="time-d"><b>저녁 · Trevi Terrace Korean Restaurant</b> (한식)<div class="time-sub">비빔밥·김치·라면·치킨 등 · 주소: Derviş Efendi Sok. No:18A (+90 501 085 79 50)<br>💡 <b>[맛집 2안·현지식]</b> 탑덱 케이브(Topdeck Cave) · 동굴 가정식 (Hafız Abdullah Efendi Sk. No:15)</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>6일차 · 2/18(목) 카파도키아 2일차 투어</span><span class="day-loc">카파도키아</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">새벽</span><span class="time-d"><b>[열기구 예비일]</b> 2/17 결항 시 당일 잔여석 확인 후 재시도</span></div>
+          <div class="time-row"><span class="time-t">08:30</span><span class="time-d"><b>호텔 조식 뷔페</b></span></div>
+          <div class="time-row"><span class="time-t">10:30~</span><span class="time-d"><b>비둘기 계곡(Pigeon Valley)</b> (릴라이언스 전용 밴 2일차 투어)</span></div>
+          <div class="time-row"><span class="time-t">12:00</span><span class="time-d"><b>점심 · 괴레메 터키시 라비올리 (만트)</b></span></div>
+          <div class="time-row"><span class="time-t">13:30</span><span class="time-d"><b>오르타히사르 성 &amp; 로즈밸리 전망대</b> (전용 밴)</span></div>
+          <div class="time-row"><span class="time-t">17:30</span><span class="time-d"><b>저녁 · 세텐 레스토랑 (Seten)</b> (일몰 테라스 항아리 케밥)<div class="time-sub">주소: Müzeyyen Sk. No:1 · 일몰 감상 후 식사</div></span></div>
+          <div class="time-row"><span class="time-t">20:00</span><span class="time-d"><b>스톤하우스 복귀 &amp; 짐 정리</b><div class="time-sub">내일 06:30 전후 조기 출발 확인 + 조식 도시락(런치박스) 호텔에 요청</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>7일차 · 2/19(금) 카파도키아 → 안탈리아</span><span class="day-loc">Sealife Resort</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">06:30~</span><span class="time-d"><b>체크아웃 → 카이세리(ASR) 공항 이동</b> (릴라이언스 밴)<div class="time-sub">전날 확정 픽업 시각 기준 출발 · 이날은 새벽 열기구 불가</div></span></div>
+          <div class="time-row"><span class="time-t">09:50</span><span class="time-d"><b>ASR 출발 → 11:05 안탈리아(AYT) 도착</b> (페가수스 PC 3505)<div class="time-sub">아고다 예약확정 · PNR 발권완료 · 위탁 15kg + 휴대 8kg</div></span></div>
+          <div class="time-row"><span class="time-t">11:30~</span><span class="time-d"><b>씨라이프 공항 픽업 미팅</b> (터미널 밖 대표 투숙객 이름표)<div class="time-sub">왕복 €80 (호텔 도착일 현금) · 비상 왓츠앱 총무 별도 안내 · 체크인 때 2/21 리턴 픽업(12:00~13:15) 재확인</div></span></div>
+          <div class="time-row"><span class="time-t">13:00</span><span class="time-d"><b>Sealife Family Resort Hotel 도착</b> (4실 2박 · 올인클루시브)<div class="time-sub">아고다 예약확정 · 14:00 정규 체크인 (도착 후 짐 보관 및 점심/바 이용 시간 확인)</div></span></div>
+          <div class="time-row"><span class="time-t">15:30~</span><span class="time-d"><b>콘얄트 해변 산책 · 호텔 휴식 · 올인클루시브 저녁 &amp; 바</b><div class="time-sub">호텔 내 식사·지정 주류 무제한 포함 (외부 식당 이용 시 별도 비용)</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>8일차 · 2/20(토) 안탈리아 자유일정</span><span class="day-loc">구시가지+호캉스</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">08:30</span><span class="time-d"><b>씨라이프 호텔 조식</b></span></div>
+          <div class="time-row"><span class="time-t">09:30</span><span class="time-d"><b>칼레이치 구시가지 이동</b> (택시/우버 2대 분승 · 약 30분 / 9.1km)<div class="time-sub">💡 <b>[관광 2안]</b> 페르게·아스펜도스 로마극장·하부 뒤덴 폭포 (7인 밴 대절 + 입장료 별도)</div></span></div>
+          <div class="time-row"><span class="time-t">10:00</span><span class="time-d"><b>하드리아누스의 문 &amp; 칼레이치 골목 산책</b> (도보)<div class="time-sub">로마 개선문 인증샷 → 돌길 골목 기념품점·이블리 미나렛 구경</div></span></div>
+          <div class="time-row"><span class="time-t">11:30</span><span class="time-d"><b>[사진명소 4] 칼레이치 구항구(마리나)</b> (도보 · 전망 엘리베이터)<div class="time-sub">고대 성벽 아래 요트·지중해 바다 전경 촬영</div></span></div>
+          <div class="time-row"><span class="time-t">12:15</span><span class="time-d"><b>구항구·골목 점심 또는 터키 커피</b> (도보)<div class="time-sub">현지 케밥/해산물 가볍게 식사 또는 카페 (호텔 올인클루시브 복귀 가능)</div></span></div>
+          <div class="time-row"><span class="time-t">14:00</span><span class="time-d"><b>씨라이프 호텔 복귀</b> (택시/우버 2대 · 약 30분)</span></div>
+          <div class="time-row"><span class="time-t">14:30~</span><span class="time-d"><b>호텔 올인클루시브 호캉스 · 콘얄트 해변</b><div class="time-sub">실내수영장·터키식 사우나(하맘)·해변 산책 후 호텔 저녁 &amp; 바 (추가비용 0원)<br>💡 <b>[저녁 2안]</b> 칼레이치 해산물 메제(Meze) · 외부 식사 시 별도 비용</div></span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>9일차 · 2/21(일) 안탈리아 → IST → 인천</span><span class="day-loc">귀국 출발</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">08:30</span><span class="time-d"><b>씨라이프 조식 · 오전 자유시간 · 체크아웃</b><div class="time-sub">인근 미그로스(Migros) 마트 등에서 로쿰·올리브오일·선물 쇼핑 → 11:45 로비 집결</div></span></div>
+          <div class="time-row"><span class="time-t">12:00</span><span class="time-d"><b>씨라이프 픽업 밴 출발 → 13:00 AYT 공항 수속</b><div class="time-sub">왕복 €80에 포함 (체크인 때 확정한 리턴 픽업 시각 확인)</div></span></div>
+          <div class="time-row"><span class="time-t">15:55</span><span class="time-d"><b>AYT 출발 → 17:30 이스탄불(IST) 도착</b> (터키항공 TK 2419)<div class="time-sub">아고다 예약확정 · PNR 발권완료 · 위탁 15kg + 휴대 8kg</div></span></div>
+          <div class="time-row"><span class="time-t">17:30~</span><span class="time-d"><b>IST 수하물 수령 &amp; 국제선 재수속</b> (4시간 25분 여유)<div class="time-sub">별도 발권이라 짐 찾고 위층 국제선 카운터(A·B·D·F, 도보 15~25분) 재수속 · 대한항공 마감 20:55</div></span></div>
+          <div class="time-row"><span class="time-t">21:55</span><span class="time-d"><b>이스탄불 출발</b> (대한항공 KE956 직항 · 발권완료)</span></div>
+        </div>
+      </div>
+
+      <div class="day-block">
+        <div class="day-head"><span>10일차 · 2/22(월) 인천 귀국</span><span class="day-loc">인천공항 T2</span></div>
+        <div class="time-list">
+          <div class="time-row"><span class="time-t">13:55</span><span class="time-d"><b>인천공항 제2터미널 도착</b> · 수하물 수령 후 귀가 완료!</span></div>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <div class="row-top"><span>🎒 2월 현지 날씨 · 준비물 팁</span><span>일교차 대비</span></div>
+        <div class="row-sub">카파도키아 새벽(열기구)은 영하권이라 경량패딩·장갑 필수! 트램은 컨택리스 해외결제 카드(65TL)로 바로 탑승해요.</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+  const target = new Date('2027-02-13T00:00:00+09:00');
+  const now = new Date();
+  const diff = Math.ceil((target - now) / (1000 * 60 * 60 * 24));
+  document.getElementById('dday').textContent = diff > 0 ? `출발 D-${diff}` : (diff === 0 ? '오늘 출발!' : '여행 중');
+
+  const tabs = document.querySelectorAll('.tab');
+  const cards = document.querySelectorAll('.card');
+  tabs.forEach(t => {
+    t.addEventListener('click', () => {
+      tabs.forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      const sec = t.dataset.sec;
+      cards.forEach(c => c.classList.toggle('hidden', sec !== 'all' && c.dataset.sec !== sec));
+    });
+  });
+
+  document.querySelectorAll('.chk-item input[type="checkbox"], .member-chip input[type="checkbox"]').forEach(cb => {
+    const key = cb.id;
+    const parent = cb.closest('.chk-item') || cb.closest('.member-chip');
+    if (localStorage.getItem(key) === 'true') {
+      cb.checked = true;
+      if (parent) parent.classList.add('done');
+    }
+    cb.addEventListener('change', () => {
+      localStorage.setItem(key, cb.checked ? 'true' : 'false');
+      if (parent) parent.classList.toggle('done', cb.checked);
+    });
+  });
+
+  const MEMBERS = ['손○○', '김○○', '이○○', '김○○', '문희', '김○○', '민지'];
+  const RATES = { KRW: 1, EUR: 1500, TRY: 42 };
+  const SYMS = { KRW: '원', EUR: '€', TRY: '₺' };
+
+  function loadExpenses() {
+    try { return JSON.parse(localStorage.getItem('tk_expenses') || '[]'); }
+    catch { return []; }
+  }
+  function saveExpenses(list) {
+    localStorage.setItem('tk_expenses', JSON.stringify(list));
+  }
+  function renderExpenses() {
+    const list = loadExpenses();
+    const ul = document.getElementById('expList');
+    const sumEl = document.getElementById('settleSummary');
+    ul.innerHTML = '';
+    if (!list.length) {
+      sumEl.textContent = '아직 추가된 현지 지출이 없어요.';
+      return;
+    }
+    let totalKrw = 0;
+    let personalKrw = 0;
+    const paid = {};
+    MEMBERS.forEach(m => { paid[m] = 0; });
+
+    list.forEach((item, idx) => {
+      const krw = Math.round(item.amt * (RATES[item.cur] || 1));
+      totalKrw += krw;
+      if (item.payer !== '공통비') {
+        personalKrw += krw;
+        if (paid[item.payer] !== undefined) paid[item.payer] += krw;
+      }
+      const li = document.createElement('li');
+      li.className = 'exp-item';
+      const info = document.createElement('div');
+      const strong = document.createElement('strong');
+      strong.textContent = item.name;
+      const payerSpan = document.createElement('span');
+      payerSpan.style.color = 'var(--muted)';
+      payerSpan.textContent = ` (${item.payer})`;
+      info.appendChild(strong);
+      info.appendChild(document.createTextNode(` · ${item.amt.toLocaleString()}${SYMS[item.cur] || ''}`));
+      info.appendChild(payerSpan);
+      li.appendChild(info);
+      ul.appendChild(li);
+    });
+
+    const perPerson = Math.round(personalKrw / MEMBERS.length);
+    const lines = [`<strong>총 추가 지출: 약 ${totalKrw.toLocaleString()}원</strong> (개인 선결제 ${personalKrw.toLocaleString()}원 · 1인당 ${perPerson.toLocaleString()}원)`];
+    if (personalKrw > 0) {
+      const diffs = MEMBERS.map(m => {
+        const d = paid[m] - perPerson;
+        if (d > 0) return `${m}: +${d.toLocaleString()}원 받기`;
+        if (d < 0) return `${m}: ${Math.abs(d).toLocaleString()}원 내기`;
+        return `${m}: 0원`;
+      });
+      lines.push(diffs.join(' · '));
+    }
+    sumEl.innerHTML = lines.join('<br>');
+  }
+
+  renderExpenses();
+
+  function loadNotices() {
+    try { return JSON.parse(localStorage.getItem('tk_notices') || '[]'); }
+    catch { return []; }
+  }
+  function renderNotices() {
+    const list = loadNotices();
+    const cnt = document.getElementById('noticeCount');
+    cnt.textContent = `공지 ${list.length}건`;
+    const ul = document.getElementById('noticeList');
+    ul.innerHTML = '';
+    if (!list.length) {
+      const empty = document.createElement('li');
+      empty.style.fontSize = '13px';
+      empty.style.color = 'var(--muted)';
+      empty.textContent = '아직 등록된 공지가 없어요.';
+      ul.appendChild(empty);
+      return;
+    }
+    const indexed = list.map((item, idx) => ({ item, idx }));
+    indexed.sort((a, b) => {
+      if (!!b.item.pinned !== !!a.item.pinned) return b.item.pinned ? 1 : -1;
+      return (b.item.ts || 0) - (a.item.ts || 0);
+    });
+    indexed.forEach(({ item }) => {
+      const li = document.createElement('li');
+      li.className = 'notice-item' + (item.pinned ? ' pinned' : '');
+
+      const meta = document.createElement('div');
+      meta.className = 'notice-meta';
+      const left = document.createElement('div');
+      const author = document.createElement('span');
+      author.className = 'notice-author';
+      author.textContent = (item.pinned ? '📌 ' : '') + (item.author || '손○○');
+      const time = document.createElement('span');
+      time.textContent = item.date ? ` · ${item.date}` : '';
+      left.appendChild(author);
+      left.appendChild(time);
+      meta.appendChild(left);
+
+      const body = document.createElement('div');
+      body.className = 'notice-body';
+      body.textContent = item.text || '';
+
+      li.appendChild(meta);
+      li.appendChild(body);
+      ul.appendChild(li);
+    });
+  }
+
+  renderNotices();
+</script>
+</body>
+</html>
